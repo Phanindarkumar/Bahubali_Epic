@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Baahubali: The Beginning | Cinematic Experience</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;800&family=Fauna+One&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="intro-overlay">
+        <div class="gate left-gate"></div>
+        <div class="gate right-gate"></div>
+        <div class="logo-container">
+            <img src="assets/title.png" alt="Baahubali Logo" class="intro-logo">
+        </div>
+    </div>
+
+    <section id="hero-landing">
+    <div class="hero-bg">
+        <video id="heroVideo" class="hero-video" autoplay muted playsinline poster="assets/mahishmati.jpg">
+            <source src="assets/video_background.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+        
+        <div class="hero-vignette"></div> 
+        <div class="hero-particles"></div> 
+    </div>
+        <div class="brand-box">
+            <img src="assets/title.png" alt="Logo" class="hero-logo">
+        </div>
+        
+        <div class="cta-wrapper">
+            <button class="btn-explore" onclick="enterCharacterMode()">
+                <span class="btn-text">Enter The Legend</span>
+                <div class="btn-glow"></div>
+            </button>
+        </div>
+    </section>
+
+    <main id="main-interface" class="hidden">
+        
+        <header>
+            <div class="nav-brand" onclick="returnToHero()">Baahubali</div>
+            <nav>
+                <span>The Beginning</span>
+                <span>The Conclusion</span>
+                <span class="active">Legends</span>
+            </nav>
+        </header>
+
+        <div class="slider-bg-effect"></div>
+
+        <section class="character-slider">
+            
+            <div class="slide img-left active" id="c1">
+                <div class="char-image-wrapper">
+                    <img src="assets/Bahubali-1.png" alt="Baahubali" class="char-img"> 
+                </div>
+                <div class="char-info">
+                    <h1 class="char-name">Amarendra <br><span class="text-green">Baahubali</span></h1>
+                    <div class="divider"></div>
+                    <p class="char-desc">The Crown Prince. A warrior defined not by the enemies he kills, but by the lives he saves. His dharma is his shield.</p>
+                    <div class="stats-grid">
+                        <div class="stat"><span>Strength</span>100</div>
+                        <div class="stat"><span>Virtue</span>100</div>
+                        <div class="stat"><span>Weapon</span>Sword</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide img-left" id="c2">
+                <div class="char-image-wrapper">
+                    <img src="assets/Ballaldeva.png" alt="Bhallaladeva" class="char-img">
+                </div>
+                <div class="char-info">
+                    <h1 class="char-name">King <br><span class="text-crimson">Bhallaladeva</span></h1>
+                    <div class="divider"></div>
+                    <p class="char-desc">The Ruthless Conqueror. His physical might is unmatched, but his heart is poisoned by jealousy and a hunger for the throne.</p>
+                    <div class="stats-grid">
+                        <div class="stat"><span>Strength</span>99</div>
+                        <div class="stat"><span>Cruelty</span>100</div>
+                        <div class="stat"><span>Weapon</span>Mace</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide img-left" id="c3">
+                <div class="char-image-wrapper">
+                    <img src="assets/Devasena.png" alt="Devasena" class="char-img">
+                </div>
+                <div class="char-info">
+                    <h1 class="char-name">Princess <br><span class="text-pink">Devasena</span></h1>
+                    <div class="divider"></div>
+                    <p class="char-desc">The Fiery Queen. She is the embodiment of courage. She bows to no injustice and her aim never misses its mark.</p>
+                    <div class="stats-grid">
+                        <div class="stat"><span>Skill</span>Archery</div>
+                        <div class="stat"><span>Spirit</span>Unbroken</div>
+                        <div class="stat"><span>Role</span>Queen</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide img-left" id="c4">
+                <div class="char-image-wrapper">
+                    <img src="assets/Sivagami.png" alt="Sivagami" class="char-img">
+                </div>
+                <div class="char-info">
+                    <h1 class="char-name">Rajmata <br><span class="text-lavender">Sivagami</span></h1>
+                    <div class="divider"></div>
+                    <p class="char-desc">The Iron Hand. "My Word is Administration." She carried the weight of the kingdom and two children with equal strength.</p>
+                    <div class="stats-grid">
+                        <div class="stat"><span>Power</span>Political</div>
+                        <div class="stat"><span>Will</span>Iron</div>
+                        <div class="stat"><span>Role</span>Regent</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="slide img-right" id="c5">
+                <div class="char-info">
+                    <h1 class="char-name">Pingala <br><span class="text-crimson">Bijjaladeva</span></h1>
+                    <div class="divider"></div>
+                    <p class="char-desc">The Manipulator. Denied the throne due to his disability, his sharp tongue and cunning mind are his deadliest weapons.</p>
+                    <div class="stats-grid">
+                        <div class="stat"><span>Cunning</span>100</div>
+                        <div class="stat"><span>Loyalty</span>Zero</div>
+                        <div class="stat"><span>Role</span>Advisor</div>
+                    </div>
+                </div>
+                <div class="char-image-wrapper">
+                    <img src="assets/Bijjaladeva.png" alt="Bijjaladeva" class="char-img">
+                </div>
+            </div>
+
+        </section>
+
+        <div class="slider-controls">
+            <button class="nav-arrow" onclick="changeSlide(-1)">
+                <span>&#8592;</span> PREV
+            </button>
+            <div class="progress-bar">
+                <div class="progress-fill" id="progress"></div>
+            </div>
+            <button class="nav-arrow" onclick="changeSlide(1)">
+                NEXT <span>&#8594;</span>
+            </button>
+        </div>
+    </main>
+
+    <script>
+        // --- 1. INTRO SEQUENCE ---
+        // --- 1. INTRO SEQUENCE ---
+        window.addEventListener('load', () => {
+            const logo = document.querySelector('.intro-logo');
+            const overlay = document.getElementById('intro-overlay');
+            const landing = document.getElementById('hero-landing');
+            const video = document.getElementById('heroVideo');
+
+// 1. PAUSE VIDEO INITIALLY (Optional: prevents playing behind gates)
+            video.pause();
+
+            setTimeout(() => {
+                logo.classList.add('vaporize');
+        
+                setTimeout(() => {
+                    overlay.classList.add('gates-open');
+            
+                   setTimeout(() => {
+                       overlay.style.display = 'none';
+                      landing.classList.add('active'); 
+                
+                   // 2. PLAY VIDEO NOW (When gates are gone)
+                      video.play(); 
+                    }, 1200);
+              }, 1000);
+          }, 1500);
+        });
+        // --- 2. HERO TO SLIDER TRANSITION ---
+        function enterCharacterMode() {
+            const landing = document.getElementById('hero-landing');
+            const mainInterface = document.getElementById('main-interface');
+
+            // Cinematic Zoom Effect
+            landing.style.transform = "scale(1.5)";
+            landing.style.opacity = "0";
+            landing.style.filter = "blur(10px)";
+            
+            setTimeout(() => {
+                landing.style.display = 'none';
+                mainInterface.style.display = 'block';
+                // Trigger Reflow
+                void mainInterface.offsetWidth; 
+                mainInterface.classList.remove('hidden');
+                mainInterface.classList.add('visible');
+            }, 800);
+        }
+
+        function returnToHero() {
+            location.reload(); 
+        }
+
+        // --- 3. SLIDER LOGIC ---
+        let slideIndex = 0;
+        const slides = document.querySelectorAll('.slide');
+        const progress = document.getElementById('progress');
+
+        function updateProgress() {
+            const percentage = ((slideIndex + 1) / slides.length) * 100;
+            progress.style.width = percentage + '%';
+        }
+
+        function showSlide(n) {
+            slides.forEach(slide => slide.classList.remove('active'));
+            
+            slideIndex = n;
+            if (slideIndex >= slides.length) slideIndex = 0;
+            if (slideIndex < 0) slideIndex = slides.length - 1;
+
+            slides[slideIndex].classList.add('active');
+            updateProgress();
+        }
+
+        function changeSlide(n) {
+            showSlide(slideIndex + n);
+        }
+
+        updateProgress();
+    </script>
+</body>
+</html>
